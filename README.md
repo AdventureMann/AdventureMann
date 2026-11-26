@@ -24,11 +24,11 @@ I started this profile in highschool when we learnt web development using the An
 
 # All my noteworthy projects 🌟
 Interesting projects you should check out!
-
+<!--
 ## Side Projects ⭐
 * [ArcheoBrowser](https://codeberg.org/AdventureMann/ArcheoBrowser.git) - A WIP Vue.js webapp
 * [TempleTrails](https://codeberg.org/AdventureMann/TempleTrails) - A WIP Minecraft 1.21.11 Mod
-
+-->
 ## Highschool Projects ⭐
 * [No Train No Rail](https://github.com/AdventureMann/Progetto_Finale_Treni_AF-LF) - MEAN webstack
 

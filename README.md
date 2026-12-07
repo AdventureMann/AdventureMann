@@ -1,6 +1,6 @@
 ## Welcome 👋
 
-I'm Andrea, a student-programmer based in Italy 🇮🇹.<br>
+I'm a programmer based in Italy 🇮🇹.<br>
 I started this profile in highschool when we learnt web development using the Angular framework 🅰️.
 
 🌱 I'm currently learning game development and 3D modelling.
